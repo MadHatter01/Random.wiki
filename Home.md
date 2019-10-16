@@ -1,1 +1,1 @@
-wiki page
+![](http://web.engr.oregonstate.edu/~rangarav/busybeaver/wireframes/beaver_bus.png)wiki page
