@@ -1,1 +1,1 @@
-![](http://web.engr.oregonstate.edu/~rangarav/busybeaver/wireframes.pdf)
+wiki page
